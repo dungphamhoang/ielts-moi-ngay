@@ -1,0 +1,973 @@
+{
+  "asOf": "2026-12-08",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "learner": "Phạm Hoàng Dũng",
+  "start": "2026-12-09",
+  "week1Monday": "2026-12-14",
+  "exam": {
+    "date": "2027-10-02",
+    "type": "IELTS Academic",
+    "note": "Chỉ đặt lịch thi thật sau mốc 30/5/2027 nếu thi thử đạt 6.0 (xem adjustRules)."
+  },
+  "baseline": {
+    "selfReported": 5.0,
+    "lastScoredMock": {
+      "date": "2025-12-31",
+      "source": "ZIM Test 22",
+      "L": 4.5,
+      "R": 4.5,
+      "W": 4.0,
+      "S": null
+    }
+  },
+  "targets": {
+    "overall": 7.0,
+    "profile": {
+      "L": 7.5,
+      "R": 7.5,
+      "W": 6.5,
+      "S": 6.5
+    },
+    "safetyNet": {
+      "L": 7.5,
+      "R": 7.0,
+      "W": 6.5,
+      "S": 6.0
+    },
+    "safetyNetNote": "Tổ hợp thấp nhất vẫn ra overall 7.0: trung bình 6.75 được làm tròn lên 7.0.",
+    "rawNeeded": {
+      "L": "khoảng 32/40 cho 7.5",
+      "R": "khoảng 33/40 cho 7.5; 30/40 cho 7.0"
+    },
+    "line": [
+      {
+        "date": "2026-12-13",
+        "overall": 5.0,
+        "label": "Chẩn đoán"
+      },
+      {
+        "date": "2027-03-07",
+        "overall": 5.5,
+        "label": "Mốc GĐ1"
+      },
+      {
+        "date": "2027-05-30",
+        "overall": 6.0,
+        "label": "Mốc GĐ2"
+      },
+      {
+        "date": "2027-08-22",
+        "overall": 6.5,
+        "label": "Mốc GĐ3"
+      },
+      {
+        "date": "2027-10-02",
+        "overall": 7.0,
+        "label": "Thi thật"
+      }
+    ]
+  },
+  "budget": {
+    "weekdayMinutes": 120,
+    "saturdayMinutes": 90,
+    "sunday": "Nghỉ, trừ ngày thi thử",
+    "totalHoursEstimate": "450–500 giờ tới ngày thi"
+  },
+  "phases": [
+    {
+      "id": 0,
+      "name": "Tuần 0 · Khởi động",
+      "start": "2026-12-09",
+      "end": "2026-12-13",
+      "dayKind": "build",
+      "goal": "Đặt giờ học cố định, tạo thẻ từ đầu tiên, thi chẩn đoán",
+      "doneWhen": "Có điểm thật của 4 kỹ năng"
+    },
+    {
+      "id": 1,
+      "name": "GĐ1 · Xây nền",
+      "start": "2026-12-14",
+      "end": "2027-03-07",
+      "dayKind": "build",
+      "goal": "Hết Từ vựng, Ngữ pháp, Phát âm và phần còn lại của 4 khoá kỹ năng Cơ bản; bắt đầu Trung cấp",
+      "doneWhen": "3 khoá nền tảng và 4 khoá Cơ bản xong",
+      "checkpoint": {
+        "date": "2027-03-07",
+        "overall": 5.5
+      }
+    },
+    {
+      "id": 2,
+      "name": "GĐ2 · Kỹ năng",
+      "start": "2027-03-08",
+      "end": "2027-05-30",
+      "dayKind": "build",
+      "goal": "Hết 4 khoá Trung cấp; luyện theo dạng câu hỏi; 2 bài viết mỗi tuần; Speaking Part 2 mỗi ngày",
+      "doneWhen": "4 khoá Trung cấp xong, đặt lịch thi thật",
+      "checkpoint": {
+        "date": "2027-05-30",
+        "overall": 6.0
+      }
+    },
+    {
+      "id": 3,
+      "name": "GĐ3 · Luyện đề",
+      "start": "2027-05-31",
+      "end": "2027-08-22",
+      "dayKind": "exam",
+      "goal": "Mỗi ngày một phần đề có bấm giờ, chữa theo sổ lỗi",
+      "doneWhen": "Đã làm 7 đề Recent Actual Test",
+      "checkpoint": {
+        "date": "2027-08-22",
+        "overall": 6.5
+      }
+    },
+    {
+      "id": 4,
+      "name": "GĐ4 · Về đích",
+      "start": "2027-08-23",
+      "end": "2027-10-02",
+      "dayKind": "exam",
+      "goal": "Thi thử đủ đề mỗi Chủ nhật, tuần cuối giảm tải",
+      "doneWhen": "Thi thật 2/10/2027",
+      "checkpoint": {
+        "date": "2027-10-02",
+        "overall": 7.0
+      }
+    }
+  ],
+  "weeklyRhythm": {
+    "mon": {
+      "skill": "L",
+      "base": "VOC"
+    },
+    "tue": {
+      "skill": "W",
+      "base": "GRA"
+    },
+    "wed": {
+      "skill": "R",
+      "base": "VOC"
+    },
+    "thu": {
+      "skill": "S",
+      "base": "PRO"
+    },
+    "fri": {
+      "skill": "W",
+      "base": "GRA"
+    },
+    "sat": {
+      "template": "saturday",
+      "skill": "S"
+    },
+    "sun": {
+      "template": "rest"
+    }
+  },
+  "baseFallback": [
+    "VOC",
+    "GRA",
+    "PRO",
+    "MINING"
+  ],
+  "blocks": {
+    "setup": {
+      "label": "Thiết lập",
+      "minutes": 10,
+      "proof": "intention",
+      "how": "Viết câu cam kết 'Sau khi ___, mình học ở ___ lúc ___' và đặt báo thức cho giờ đó. Chỉ hiện khi chưa có câu cam kết."
+    },
+    "srs": {
+      "label": "Ôn thẻ từ",
+      "minutes": 15,
+      "proof": "cardsReviewed",
+      "how": "Ôn hết thẻ đến hạn (tối đa 60), thêm thẻ mới từ unit hôm qua. Luôn làm đầu tiên: đây là việc dễ nhất để bắt đầu."
+    },
+    "base": {
+      "label": "Nền tảng",
+      "minutes": 30,
+      "proof": "unitsDone",
+      "how": "Unit tiếp theo của Từ vựng / Ngữ pháp / Phát âm theo nhịp tuần."
+    },
+    "mining": {
+      "label": "Sentence mining",
+      "minutes": 30,
+      "proof": "cardsAdded",
+      "minCards": 8,
+      "url": "https://app.zim.vn/bai-giang",
+      "how": "Đọc hoặc nghe 1 bài ngắn (bài đọc PREP vừa làm, hoặc ZIM Bài giảng mục IELTS), rút 8 cụm từ kèm câu ví dụ vào thẻ."
+    },
+    "skill": {
+      "label": "Kỹ năng của ngày",
+      "minutes": 50,
+      "proof": "unitsDone",
+      "how": "1–2 unit tiếp theo trong chuỗi khoá PREP của kỹ năng hôm nay (Cơ bản rồi Trung cấp). Hết khoá thì làm bài luyện ở mục practice."
+    },
+    "speak": {
+      "label": "Nói không áp lực",
+      "minutes": 15,
+      "proof": "note",
+      "how": "Theo speakLadder."
+    },
+    "log": {
+      "label": "Chốt ngày",
+      "minutes": 10,
+      "proof": "errorsLogged",
+      "how": "Ghi mỗi câu sai vào Sổ lỗi: sai gì, vì sao, lần sau làm gì. Không có lỗi mới thì tick xác nhận."
+    },
+    "review": {
+      "label": "Chữa phần đề",
+      "minutes": 30,
+      "proof": "errorsLogged",
+      "how": "Đọc transcript hoặc giải thích từng câu sai của phần đề vừa làm, ghi sổ lỗi, viết lại câu hoặc đoạn yếu nhất."
+    },
+    "errReview": {
+      "label": "Làm lại câu sai",
+      "minutes": 20,
+      "proof": "errorsReviewed",
+      "how": "Làm lại các lỗi còn mở, cũ nhất trước. Một lỗi đúng 2 lần liên tiếp thì đóng."
+    },
+    "weekly": {
+      "label": "Review tuần",
+      "minutes": 15,
+      "proof": "weeklyReview",
+      "how": "Trả lời 3 câu hỏi ở weeklyQuestions."
+    },
+    "nextWeek": {
+      "label": "Xem lịch tuần sau",
+      "minutes": 10,
+      "proof": "check",
+      "how": "Xem unit kế tiếp của từng kỹ năng và ngày thi thử gần nhất; đặt phòng tự học ZIM nếu cần."
+    },
+    "mock": {
+      "label": "Thi thử",
+      "minutes": 165,
+      "proof": "mockScores",
+      "how": "Bấm giờ thật, làm hết đề kể cả khi biết mình đang làm kém, nhập điểm ngay, ghi ít nhất 10 lỗi."
+    }
+  },
+  "dayTemplates": {
+    "weekdayBuild": [
+      [
+        "srs",
+        15
+      ],
+      [
+        "base",
+        30
+      ],
+      [
+        "skill",
+        50
+      ],
+      [
+        "speak",
+        15
+      ],
+      [
+        "log",
+        10
+      ]
+    ],
+    "weekdayExam": [
+      [
+        "srs",
+        15
+      ],
+      [
+        "skill",
+        50
+      ],
+      [
+        "review",
+        30
+      ],
+      [
+        "speak",
+        15
+      ],
+      [
+        "log",
+        10
+      ]
+    ],
+    "saturday": [
+      [
+        "srs",
+        15
+      ],
+      [
+        "skill",
+        30
+      ],
+      [
+        "errReview",
+        20
+      ],
+      [
+        "weekly",
+        15
+      ],
+      [
+        "nextWeek",
+        10
+      ]
+    ],
+    "rest": [],
+    "mock": [
+      [
+        "mock",
+        165
+      ]
+    ]
+  },
+  "modes": {
+    "full": {
+      "label": "Đủ",
+      "minutes": 120,
+      "keep": "all"
+    },
+    "busy": {
+      "label": "Bận",
+      "minutes": 40,
+      "keep": [
+        [
+          "srs",
+          15
+        ],
+        [
+          "skill",
+          25
+        ]
+      ]
+    },
+    "min": {
+      "label": "Tối thiểu",
+      "minutes": 15,
+      "keep": [
+        [
+          "srs",
+          10
+        ],
+        [
+          "speak",
+          5
+        ]
+      ]
+    },
+    "work90": {
+      "label": "Ngày đi làm",
+      "minutes": 90,
+      "keep": [
+        [
+          "srs",
+          15
+        ],
+        [
+          "skill",
+          50
+        ],
+        [
+          "speak",
+          15
+        ],
+        [
+          "log",
+          10
+        ]
+      ],
+      "note": "Bỏ khối Nền tảng hoặc Chữa phần đề"
+    }
+  },
+  "specialPeriods": [
+    {
+      "id": "tet",
+      "name": "Tết Đinh Mùi",
+      "start": "2027-02-04",
+      "end": "2027-02-10",
+      "forceMode": "min",
+      "note": "Mùng 1 Tết là thứ Bảy 6/2/2027"
+    },
+    {
+      "id": "internship",
+      "name": "Thực tập hè",
+      "start": "2027-06-01",
+      "end": "2027-08-31",
+      "suggestMode": "work90",
+      "note": "Chỉ gợi ý khi bật 'Đang đi làm' trong Cài đặt; ngày thực tập chính xác chưa chốt"
+    }
+  ],
+  "speakLadder": [
+    {
+      "from": "2026-12-09",
+      "to": "2027-01-10",
+      "label": "Shadowing 15 phút",
+      "how": "Lấy 1 đoạn audio vừa học trên PREP (Phát âm hoặc Listening). Nghe 1 câu, dừng, nhại lại y hệt cả ngữ điệu; 10–15 câu. Không ai nghe, không cần ghi âm."
+    },
+    {
+      "from": "2027-01-11",
+      "to": "2027-03-07",
+      "label": "Shadowing 10 phút + 1 câu Part 1 tự ghi âm",
+      "how": "Chọn 1 câu hỏi Part 1, nói 30–45 giây, ghi âm bằng điện thoại, nghe lại, ghi 1 lỗi."
+    },
+    {
+      "from": "2027-03-08",
+      "to": "2027-05-30",
+      "label": "1 cue card Part 2",
+      "how": "Chuẩn bị 1 phút, nói 2 phút, ghi âm, nghe lại, ghi 1 lỗi. Mỗi tuần một buổi nói với bạn học."
+    },
+    {
+      "from": "2027-05-31",
+      "to": "2027-10-02",
+      "label": "Part 2 + Part 3 bấm giờ",
+      "how": "Đề từ Speaking Forecast quý hiện tại; dùng lượt Phòng ảo AI khi còn."
+    }
+  ],
+  "practice": {
+    "L": {
+      "build": {
+        "label": "Luyện theo dạng câu hỏi Listening",
+        "url": "https://app.prepedu.com/vi/test-practice",
+        "proof": "score",
+        "how": "PREP → Luyện đề → Luyện theo dạng bài → Listening. Chọn dạng sai nhiều nhất trong Sổ lỗi, làm 2 bài."
+      },
+      "exam": {
+        "label": "1 section Listening bấm giờ",
+        "url": "https://app.zim.vn/full-practice-test",
+        "proof": "score",
+        "how": "Đề ZIM dự phòng (Test 24, 29, 30, 11, 12, 15; mỗi đề tối đa 3 lượt) hoặc PREP Recent Actual Test 10. Không dùng đề đã xếp cho thi thử."
+      }
+    },
+    "R": {
+      "build": {
+        "label": "Luyện theo dạng câu hỏi Reading",
+        "url": "https://app.prepedu.com/vi/test-practice",
+        "proof": "score",
+        "how": "PREP → Luyện đề → Luyện theo dạng bài → Reading. Ưu tiên dạng sai nhiều nhất."
+      },
+      "exam": {
+        "label": "1 passage Reading trong 20 phút",
+        "url": "https://app.zim.vn/full-practice-test",
+        "proof": "score",
+        "how": "Passage từ đề ZIM dự phòng hoặc PREP Recent Actual Test 10."
+      }
+    },
+    "W": {
+      "build": {
+        "label": "Viết 1 bài Task 2 rồi so bài mẫu",
+        "url": "https://app.prepedu.com/vi/test-practice/ielts/444",
+        "proof": "writing",
+        "how": "Đề từ PREP Writing Latest Real Tests. Chưa bấm giờ; viết xong so bài mẫu, ghi 3 lỗi."
+      },
+      "exam": {
+        "label": "Task 2 trong 40 phút (thứ Ba) / Task 1 trong 20 phút (thứ Sáu)",
+        "url": "https://app.prepedu.com/vi/test-practice/ielts/444",
+        "proof": "writing",
+        "how": "Đề từ PREP Writing Latest Real Tests; chấm bằng Phòng ảo AI nếu còn lượt."
+      }
+    },
+    "S": {
+      "build": {
+        "label": "Speaking Part 2 theo Forecast",
+        "url": "https://app.prepedu.com/vi/test-practice",
+        "proof": "note",
+        "how": "PREP → Luyện đề → Speaking Forecast (bộ miễn phí Quý I–II/2026). 2 cue card, ghi âm, nghe lại."
+      },
+      "exam": {
+        "label": "Speaking Part 1–3 bấm giờ",
+        "url": "https://app.prepedu.com/vi/test-practice",
+        "proof": "note",
+        "how": "Đề Forecast quý hiện tại; tự ghi âm hoặc Phòng ảo AI."
+      }
+    }
+  },
+  "mocks": [
+    {
+      "id": "M0",
+      "date": "2026-12-13",
+      "title": "ZIM Test 21 (đầu ra 5.5)",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.zim.vn/full-practice-test",
+      "how": "Lọc Trình độ: Đầu ra 5.5 → IELTS PRACTICE TEST - TEST 21",
+      "role": "Chẩn đoán",
+      "targetOverall": 5.0
+    },
+    {
+      "id": "M1",
+      "date": "2027-01-10",
+      "title": "PREP Recent Actual Test 1 + 1 bài Task 2",
+      "parts": [
+        "L",
+        "R",
+        "W"
+      ],
+      "url": "https://app.prepedu.com/vi/test-practice/ielts/445",
+      "how": "Test 1; Task 2 lấy từ Writing Latest Real Tests",
+      "extraUrl": "https://app.prepedu.com/vi/test-practice/ielts/444"
+    },
+    {
+      "id": "M2",
+      "date": "2027-01-31",
+      "title": "PREP Recent Actual Test 2 + Speaking Part 1–3",
+      "parts": [
+        "L",
+        "R",
+        "S"
+      ],
+      "url": "https://app.prepedu.com/vi/test-practice/ielts/445",
+      "how": "Test 2; Speaking dùng Phòng ảo AI hoặc tự ghi âm"
+    },
+    {
+      "id": "M3",
+      "date": "2027-03-07",
+      "title": "PREP Recent Actual Test 3 + Task 1 + Task 2",
+      "parts": [
+        "L",
+        "R",
+        "W"
+      ],
+      "url": "https://app.prepedu.com/vi/test-practice/ielts/445",
+      "how": "Test 3; Writing 60 phút",
+      "role": "Mốc GĐ1",
+      "targetOverall": 5.5,
+      "extraUrl": "https://app.prepedu.com/vi/test-practice/ielts/444"
+    },
+    {
+      "id": "M4",
+      "date": "2027-04-04",
+      "title": "ZIM Test 23 (đầu ra 5.5)",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.zim.vn/full-practice-test",
+      "how": "Lọc Trình độ: Đầu ra 5.5 → TEST 23"
+    },
+    {
+      "id": "M5",
+      "date": "2027-05-02",
+      "title": "PREP Recent Actual Test 4 + Speaking",
+      "parts": [
+        "L",
+        "R",
+        "S"
+      ],
+      "url": "https://app.prepedu.com/vi/test-practice/ielts/445",
+      "how": "Test 4"
+    },
+    {
+      "id": "M6",
+      "date": "2027-05-30",
+      "title": "PREP Recent Actual Test 5 + Writing + Speaking",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.prepedu.com/vi/test-practice/ielts/445",
+      "how": "Test 5; Writing 60 phút",
+      "role": "Mốc GĐ2 · đặt lịch thi thật",
+      "targetOverall": 6.0,
+      "extraUrl": "https://app.prepedu.com/vi/test-practice/ielts/444"
+    },
+    {
+      "id": "M7",
+      "date": "2027-06-27",
+      "title": "ZIM Test 18 (đầu ra 6.5)",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.zim.vn/full-practice-test/detail/693db38dad202e756501caa7",
+      "how": "Bấm 'Bắt đầu làm bài' (đã dùng 1/3 lượt)"
+    },
+    {
+      "id": "M8",
+      "date": "2027-07-25",
+      "title": "PREP Recent Actual Test 6 + Writing + Speaking",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.prepedu.com/vi/test-practice/ielts/445",
+      "how": "Test 6",
+      "extraUrl": "https://app.prepedu.com/vi/test-practice/ielts/444"
+    },
+    {
+      "id": "M9",
+      "date": "2027-08-22",
+      "title": "PREP Recent Actual Test 7 + Writing + Speaking",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.prepedu.com/vi/test-practice/ielts/445",
+      "how": "Test 7",
+      "role": "Mốc GĐ3",
+      "targetOverall": 6.5,
+      "extraUrl": "https://app.prepedu.com/vi/test-practice/ielts/444"
+    },
+    {
+      "id": "M10",
+      "date": "2027-08-29",
+      "title": "ZIM Test 26 (đầu ra 8.0)",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.zim.vn/full-practice-test",
+      "how": "Lọc Trình độ: Đầu ra 8.0 → TEST 26"
+    },
+    {
+      "id": "M11",
+      "date": "2027-09-05",
+      "title": "PREP Recent Actual Test 8 + Writing + Speaking",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.prepedu.com/vi/test-practice/ielts/445",
+      "how": "Test 8",
+      "extraUrl": "https://app.prepedu.com/vi/test-practice/ielts/444"
+    },
+    {
+      "id": "M12",
+      "date": "2027-09-12",
+      "title": "ZIM Test 27 (đầu ra 8.0)",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.zim.vn/full-practice-test",
+      "how": "Lọc Trình độ: Đầu ra 8.0 → TEST 27"
+    },
+    {
+      "id": "M13",
+      "date": "2027-09-19",
+      "title": "PREP Recent Actual Test 9 + Writing + Speaking",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.prepedu.com/vi/test-practice/ielts/445",
+      "how": "Test 9",
+      "extraUrl": "https://app.prepedu.com/vi/test-practice/ielts/444"
+    },
+    {
+      "id": "M14",
+      "date": "2027-09-26",
+      "title": "ZIM Test 28 (đầu ra 8.0) · tổng duyệt",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "https://app.zim.vn/full-practice-test",
+      "how": "Làm đúng khung giờ của buổi thi thật",
+      "role": "Tổng duyệt"
+    },
+    {
+      "id": "EXAM",
+      "date": "2027-10-02",
+      "title": "IELTS Academic · thi thật",
+      "parts": [
+        "L",
+        "R",
+        "W",
+        "S"
+      ],
+      "url": "",
+      "how": "Ngủ đủ, đến sớm 30 phút",
+      "role": "Thi thật",
+      "targetOverall": 7.0
+    }
+  ],
+  "adjustRules": [
+    {
+      "when": "Thi thử thấp hơn đường mục tiêu từ 0.5 band trở lên",
+      "then": "4 tuần tiếp theo chuyển 1 buổi mỗi tuần từ kỹ năng mạnh nhất sang kỹ năng yếu nhất của bài thi đó. Không đổi ngày thi ở mốc 7/3."
+    },
+    {
+      "when": "Mốc 30/5/2027 dưới 6.0",
+      "then": "Chưa đặt lịch thi; dời ngày thi sang tháng 12/2027, kéo GĐ3 thêm 8 tuần, giữ nhịp tuần."
+    },
+    {
+      "when": "Mốc 22/8/2027 dưới 6.5",
+      "then": "Cân nhắc dời thi 4–8 tuần trong hạn đổi lịch của đơn vị tổ chức thi."
+    },
+    {
+      "when": "Đứt chuỗi từ 3 ngày trở lên",
+      "then": "Tuần kế tiếp chạy chế độ Bận (40 phút) để khởi động lại, không học bù."
+    },
+    {
+      "when": "Một kỹ năng tụt 2 lần thi thử liên tiếp",
+      "then": "Phân tích lỗi 3 bài làm gần nhất của kỹ năng đó trước khi học nội dung mới."
+    },
+    {
+      "when": "Muốn mua thêm khoá trước 30/5/2027",
+      "then": "Không mua. Sau mốc đó mới cân nhắc gói luyện đề AI không giới hạn của PREP nếu Writing/Speaking cần nhiều lượt chấm hơn."
+    }
+  ],
+  "weeklyQuestions": [
+    "Tuần này điều gì giúp bạn học được nhiều nhất?",
+    "Chỗ nào bị kẹt hoặc bỏ dở, và vì sao?",
+    "Tuần sau đổi đúng một điều gì?"
+  ],
+  "srs": {
+    "intervalsDaysByBox": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "masteredRecheckDays": 30,
+    "dailyNewMax": 15,
+    "dailyReviewMax": 60,
+    "rule": "Nhớ: lên 1 hộp (hộp 5 nhớ tiếp thì thành 'thuộc', hẹn lại sau 30 ngày). Quên: về hộp 1, hẹn ngày mai."
+  },
+  "streak": {
+    "rule": "Không bỏ 2 ngày liền",
+    "dayDone": "Hoàn thành mọi khối của chế độ đã chọn (kể cả Tối thiểu)",
+    "restDays": "Chủ nhật không có thi thử là ngày nghỉ: không tính, không làm đứt chuỗi"
+  },
+  "errorTypes": {
+    "L": [
+      "Chính tả / số ít-số nhiều",
+      "Bẫy đổi ý (distractor)",
+      "Không nghe kịp, mất dấu",
+      "Không hiểu từ hoặc cụm",
+      "Không đọc trước câu hỏi",
+      "Sai dạng từ"
+    ],
+    "R": [
+      "Không nhận ra paraphrase",
+      "True/False/Not Given",
+      "Matching Headings",
+      "Thiếu thời gian",
+      "Không hiểu từ",
+      "Chọn theo cảm giác"
+    ],
+    "W": [
+      "Trả lời chưa đúng đề (Task Response)",
+      "Bố cục, liên kết (Coherence)",
+      "Từ vựng sai hoặc lặp (Lexical)",
+      "Ngữ pháp, câu phức (Grammar)",
+      "Thiếu số liệu hoặc so sánh (Task 1)",
+      "Quá giờ"
+    ],
+    "S": [
+      "Phát âm, trọng âm",
+      "Ngập ngừng, thiếu ý (Fluency)",
+      "Từ vựng nghèo",
+      "Ngữ pháp, thì",
+      "Trả lời quá ngắn",
+      "Lạc đề"
+    ],
+    "VOC": [
+      "Quên nghĩa",
+      "Dùng sai ngữ cảnh hoặc collocation"
+    ],
+    "GRA": [
+      "Sai cấu trúc",
+      "Sai thì"
+    ]
+  },
+  "scoring": {
+    "overallRule": "Overall = trung bình 4 kỹ năng làm tròn tới 0.5: lẻ .25 làm tròn lên .5, lẻ .75 làm tròn lên số nguyên kế tiếp; .125 và .625 làm tròn xuống.",
+    "overallFormula": "overall = Math.floor((L + R + W + S) / 2 + 0.5) / 2",
+    "overallExamples": [
+      [
+        [
+          6.5,
+          6.5,
+          5.0,
+          7.0
+        ],
+        6.5
+      ],
+      [
+        [
+          6.5,
+          6.5,
+          5.5,
+          6.0
+        ],
+        6.0
+      ],
+      [
+        [
+          7.5,
+          7.0,
+          6.5,
+          6.0
+        ],
+        7.0
+      ],
+      [
+        [
+          7.5,
+          7.5,
+          6.5,
+          6.5
+        ],
+        7.0
+      ],
+      [
+        [
+          4.0,
+          3.5,
+          4.0,
+          4.0
+        ],
+        4.0
+      ]
+    ],
+    "sourceRounding": "https://kazakhstan.britishcouncil.org/exam/ielts/results/how-ielts-score-calculated",
+    "rawToBand": {
+      "note": "Ước lượng. IELTS công bố mốc trung bình: Listening 16→5, 23→6, 30→7, 35→8; Academic Reading 15→5, 23→6, 30→7, 35→8; mỗi đề lệch 1–2 câu.",
+      "source": "https://ielts.org/organisations/ielts-for-organisations/ielts-scoring-in-detail",
+      "format": "[số câu đúng tối thiểu, band], xếp giảm dần; band = dòng đầu tiên có raw >= số câu tối thiểu",
+      "L": [
+        [
+          39,
+          9.0
+        ],
+        [
+          37,
+          8.5
+        ],
+        [
+          35,
+          8.0
+        ],
+        [
+          32,
+          7.5
+        ],
+        [
+          30,
+          7.0
+        ],
+        [
+          26,
+          6.5
+        ],
+        [
+          23,
+          6.0
+        ],
+        [
+          18,
+          5.5
+        ],
+        [
+          16,
+          5.0
+        ],
+        [
+          13,
+          4.5
+        ],
+        [
+          10,
+          4.0
+        ],
+        [
+          8,
+          3.5
+        ],
+        [
+          6,
+          3.0
+        ],
+        [
+          4,
+          2.5
+        ]
+      ],
+      "R": [
+        [
+          39,
+          9.0
+        ],
+        [
+          37,
+          8.5
+        ],
+        [
+          35,
+          8.0
+        ],
+        [
+          33,
+          7.5
+        ],
+        [
+          30,
+          7.0
+        ],
+        [
+          27,
+          6.5
+        ],
+        [
+          23,
+          6.0
+        ],
+        [
+          19,
+          5.5
+        ],
+        [
+          15,
+          5.0
+        ],
+        [
+          13,
+          4.5
+        ],
+        [
+          10,
+          4.0
+        ],
+        [
+          8,
+          3.5
+        ],
+        [
+          6,
+          3.0
+        ],
+        [
+          4,
+          2.5
+        ]
+      ]
+    }
+  }
+}

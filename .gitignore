@@ -1,0 +1,8 @@
+# Những thứ không đưa lên GitHub
+
+# File tạm của macOS
+.DS_Store
+
+# Phòng khi sau này cài thư viện Node hay có file nhật ký
+node_modules/
+*.log

@@ -1,0 +1,1482 @@
+{
+  "asOf": "2026-12-08",
+  "source": "Tài khoản PREP của Dũng (app.prepedu.com → Learning → Khóa học của tôi), đọc ngày 8/12/2026. Gói IELTS Cơ bản + Trung cấp mua ngày 8/11/2023.",
+  "notes": [
+    "done = unit đã hoàn thành đủ mọi phần (sections) tại ngày asOf.",
+    "partial = unit đã làm dở, ghi số phần đã xong.",
+    "cups = số cúp PREP ghi nhận tại unit đó (mỗi phần tối đa 3 cúp). Bài kiểm tra 1/3 cúp nghĩa là điểm thấp, nên làm lại khi ôn.",
+    "PREP không có link sâu tới từng unit: chỉ mở được trang khoá (url), rồi bấm unit theo số thứ tự n.",
+    "Phòng ảo AI dùng lượt AI miễn phí của tài khoản (hiện 4 lượt nói + 4 lượt viết, làm mới ngày 1/1/2027). Hết lượt thì tự ghi âm hoặc tự viết, tự chấm theo tiêu chí, rồi đánh dấu xong.",
+    "Bài chấm là bài giáo viên chấm. Gói mua năm 2023 có thể đã hết lượt; khi đó tự chấm theo bài mẫu rồi đánh dấu xong."
+  ],
+  "unitTypes": {
+    "lesson": "Bài giảng",
+    "test": "Bài kiểm tra",
+    "ai-room": "Phòng ảo AI",
+    "graded": "Bài chấm (giáo viên)"
+  },
+  "tracks": {
+    "VOC": {
+      "name": "Từ vựng",
+      "courses": [
+        "prep-20"
+      ]
+    },
+    "GRA": {
+      "name": "Ngữ pháp",
+      "courses": [
+        "prep-16"
+      ]
+    },
+    "PRO": {
+      "name": "Phát âm",
+      "courses": [
+        "prep-28"
+      ]
+    },
+    "L": {
+      "name": "Listening",
+      "courses": [
+        "prep-49",
+        "prep-41"
+      ]
+    },
+    "R": {
+      "name": "Reading",
+      "courses": [
+        "prep-42",
+        "prep-47"
+      ]
+    },
+    "W": {
+      "name": "Writing",
+      "courses": [
+        "prep-211",
+        "prep-106"
+      ]
+    },
+    "S": {
+      "name": "Speaking",
+      "courses": [
+        "prep-112",
+        "prep-109"
+      ]
+    }
+  },
+  "courses": [
+    {
+      "id": "prep-20",
+      "prepId": 20,
+      "name": "Từ Vựng Cơ Bản Plus",
+      "level": "Cơ bản",
+      "track": "VOC",
+      "summary": "1.500 từ vựng thuộc 17 nhóm chủ đề thường gặp trong IELTS",
+      "units": [
+        {
+          "n": 1,
+          "title": "Ngoại hình",
+          "type": "lesson",
+          "done": true,
+          "cups": "5/9"
+        },
+        {
+          "n": 2,
+          "title": "Tính cách và mối quan hệ xã hội",
+          "type": "lesson",
+          "done": true,
+          "cups": "7/12"
+        },
+        {
+          "n": 3,
+          "title": "Sự kiện, lễ kỉ niệm",
+          "type": "lesson",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 4,
+          "title": "Nhà cửa",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 5,
+          "title": "Mini Test 1",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 6,
+          "title": "Thời tiết và khí hậu",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 7,
+          "title": "Cảm xúc và quan điểm",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 8,
+          "title": "Vui chơi giải trí",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 9,
+          "title": "Mua sắm",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 10,
+          "title": "Mini Test 2",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 11,
+          "title": "Ăn uống",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 12,
+          "title": "Sức khỏe",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 13,
+          "title": "Nghệ thuật và thể thao",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 14,
+          "title": "Giáo dục",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 15,
+          "title": "Mini Test 3",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 16,
+          "title": "Công việc",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 17,
+          "title": "Môi trường và thế giới tự nhiên",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 18,
+          "title": "Phim và truyền thông",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 19,
+          "title": "Mini Test 4",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 20,
+          "title": "Địa điểm, nơi chốn",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 21,
+          "title": "Phương tiện giao thông",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 22,
+          "title": "Final Test - Từ vựng",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/20",
+      "totalUnits": 22,
+      "doneUnits": 3
+    },
+    {
+      "id": "prep-16",
+      "prepId": 16,
+      "name": "Ngữ pháp trung cấp",
+      "level": "Cơ bản",
+      "track": "GRA",
+      "summary": "11 chủ điểm ngữ pháp IELTS và 4 mind map tổng hợp",
+      "units": [
+        {
+          "n": 1,
+          "title": "So sánh",
+          "type": "lesson",
+          "done": true,
+          "cups": "5/6"
+        },
+        {
+          "n": 2,
+          "title": "Thì hiện tại",
+          "type": "lesson",
+          "done": true,
+          "cups": "5/6"
+        },
+        {
+          "n": 3,
+          "title": "Thì quá khứ",
+          "type": "lesson",
+          "done": true,
+          "cups": "5/6"
+        },
+        {
+          "n": 4,
+          "title": "Mind map 1",
+          "type": "lesson",
+          "done": true,
+          "cups": "15/15"
+        },
+        {
+          "n": 5,
+          "title": "Bài kiểm tra 1",
+          "type": "test",
+          "done": true,
+          "cups": "1/3"
+        },
+        {
+          "n": 6,
+          "title": "Mạo từ a/an/the",
+          "type": "lesson",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 7,
+          "title": "Động từ khuyết thiếu",
+          "type": "lesson",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 8,
+          "title": "Giới từ",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 9,
+          "title": "Mind map 2",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 10,
+          "title": "Bài kiểm tra 2",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 11,
+          "title": "Câu bị động",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 12,
+          "title": "Câu tường thuật",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 13,
+          "title": "Mệnh đề quan hệ",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 14,
+          "title": "Mind map 3",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 15,
+          "title": "Bài kiểm tra 3",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 16,
+          "title": "Từ nối",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 17,
+          "title": "Câu điều kiện loại 1",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 18,
+          "title": "Mind map 4",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 19,
+          "title": "Bài kiểm tra cuối khoá",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/16",
+      "totalUnits": 19,
+      "doneUnits": 7
+    },
+    {
+      "id": "prep-28",
+      "prepId": 28,
+      "name": "Phát âm Cơ Bản Plus",
+      "level": "Cơ bản",
+      "track": "PRO",
+      "summary": "Ngắt cụm, nối âm, trọng âm câu, ngữ điệu (trình độ 4.0–6.0)",
+      "units": [
+        {
+          "n": 1,
+          "title": "Chunking",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 2,
+          "title": "Nối âm",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 3,
+          "title": "Progress Test",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 4,
+          "title": "Trọng âm câu",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 5,
+          "title": "Ngữ điệu",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 6,
+          "title": "Final Test - Phát âm",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/28",
+      "totalUnits": 6,
+      "doneUnits": 0
+    },
+    {
+      "id": "prep-49",
+      "prepId": 49,
+      "name": "IELTS - Listening Cơ bản",
+      "level": "Cơ bản",
+      "track": "L",
+      "summary": "Từ khoá, dự đoán đáp án, ghi chú; MCQ, điền từ, nối",
+      "units": [
+        {
+          "n": 1,
+          "title": "Xác định keywords và dự đoán đáp án",
+          "type": "lesson",
+          "done": true,
+          "cups": "5/6"
+        },
+        {
+          "n": 2,
+          "title": "Các phương pháp dự đoán câu trả lời",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 3,
+          "title": "Kĩ năng ghi chú",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 4,
+          "title": "Nghe hiểu bằng kỹ năng xác định trọng âm và tiền tố, hậu tố",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 5,
+          "title": "Kiểm tra giữa khoá Listening",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 6,
+          "title": "Dạng câu hỏi nhiều lựa chọn (Multiple-choice)",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 7,
+          "title": "Dạng câu hỏi điền từ vào chỗ trống (Gap-filling)",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 8,
+          "title": "Dạng câu hỏi nối (Matching)",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 9,
+          "title": "Kiểm tra cuối khoá Listening",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/49",
+      "totalUnits": 9,
+      "doneUnits": 1
+    },
+    {
+      "id": "prep-41",
+      "prepId": 41,
+      "name": "IELTS Listening Trung cấp",
+      "level": "Trung cấp",
+      "track": "L",
+      "summary": "Chiến lược từng dạng câu hỏi, mục tiêu 23–26/40 câu (band 6.0)",
+      "units": [
+        {
+          "n": 1,
+          "title": "Giới thiệu về khoá Listening",
+          "type": "lesson",
+          "done": true,
+          "cups": "1/3"
+        },
+        {
+          "n": 2,
+          "title": "Dạng bài Completion",
+          "type": "lesson",
+          "done": true,
+          "cups": "2/9"
+        },
+        {
+          "n": 3,
+          "title": "Dạng bài Flowchart",
+          "type": "lesson",
+          "done": true,
+          "cups": "1/3"
+        },
+        {
+          "n": 4,
+          "title": "Dạng bài trả lời câu hỏi ngắn",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 5,
+          "title": "Dạng bài MCQ",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 6,
+          "title": "Dạng bài Pick from a list",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 7,
+          "title": "Bài kiểm tra - Listening",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 8,
+          "title": "Dạng bài Matching - Listening",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 9,
+          "title": "Dạng bài Labelling a map",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 10,
+          "title": "Dạng bài Labelling a diagram",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 11,
+          "title": "Bài kiểm tra cuối khoá - Listening",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/41",
+      "totalUnits": 11,
+      "doneUnits": 3
+    },
+    {
+      "id": "prep-42",
+      "prepId": 42,
+      "name": "IELTS - Reading Cơ bản",
+      "level": "Cơ bản",
+      "track": "R",
+      "summary": "Keyword, skimming, scanning, paraphrase; MCQ, điền từ, T/F/NG, ghép nối",
+      "units": [
+        {
+          "n": 1,
+          "title": "Kĩ năng Skimming",
+          "type": "lesson",
+          "done": false,
+          "partial": "1/6 phần",
+          "cups": "4/18"
+        },
+        {
+          "n": 2,
+          "title": "Kĩ năng Scanning",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 3,
+          "title": "Nhận diện từ đồng nghĩa, trái nghĩa và paraphrase",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 4,
+          "title": "Dạng câu hỏi trắc nghiệm",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 5,
+          "title": "Bài kiểm tra giữa khoá Reading",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 6,
+          "title": "Dạng câu hỏi điền từ",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 7,
+          "title": "Dạng câu hỏi xác định đúng sai (True/False) - (Yes/No)",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 8,
+          "title": "Dạng câu hỏi ghép nối",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 9,
+          "title": "Ôn tập 4 dạng câu hỏi Reading đã học",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 10,
+          "title": "Bài kiểm tra cuối khoá Reading",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/42",
+      "totalUnits": 10,
+      "doneUnits": 0
+    },
+    {
+      "id": "prep-47",
+      "prepId": 47,
+      "name": "IELTS - Reading trung cấp",
+      "level": "Trung cấp",
+      "track": "R",
+      "summary": "Chiến lược từng dạng câu hỏi Reading, từ vựng và ngữ pháp band 6.0+",
+      "units": [
+        {
+          "n": 1,
+          "title": "Tổng quan về bài thi IELTS Reading và Giới thiệu khóa học",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 2,
+          "title": "Các hiểu nhầm và kỹ năng xử lý bài thi IELTS Reading",
+          "type": "lesson",
+          "done": false,
+          "partial": "1/2 phần",
+          "cups": "3/6"
+        },
+        {
+          "n": 3,
+          "title": "Matching Headings & Summary Completion",
+          "type": "lesson",
+          "done": true,
+          "cups": "14/18"
+        },
+        {
+          "n": 4,
+          "title": "Short Answer Questions & Gap-filling Questions",
+          "type": "lesson",
+          "done": true,
+          "cups": "10/15"
+        },
+        {
+          "n": 5,
+          "title": "Bài kiểm tra 1",
+          "type": "test",
+          "done": true,
+          "cups": "1/3"
+        },
+        {
+          "n": 6,
+          "title": "True/False/Not Given and Yes/No/Not given",
+          "type": "lesson",
+          "done": true,
+          "cups": "5/6"
+        },
+        {
+          "n": 7,
+          "title": "Multiple Choice Questions & Picking from a list",
+          "type": "lesson",
+          "done": false,
+          "partial": "6/8 phần",
+          "cups": "12/24"
+        },
+        {
+          "n": 8,
+          "title": "Bài kiểm tra 2",
+          "type": "test",
+          "done": true,
+          "cups": "1/3"
+        },
+        {
+          "n": 9,
+          "title": "Matching Information, Matching Sentence Endings & Matching Names to Opinions (Classification)",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 10,
+          "title": "Luyện đề 1",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 11,
+          "title": "Luyện đề 2",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 12,
+          "title": "Bài kiểm tra cuối khoá",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/47",
+      "totalUnits": 12,
+      "doneUnits": 5
+    },
+    {
+      "id": "prep-211",
+      "prepId": 211,
+      "name": "IELTS Writing Cơ Bản Plus 2",
+      "level": "Cơ bản",
+      "track": "W",
+      "summary": "Câu, đoạn văn, Writing Task 1 các dạng biểu đồ, Writing Task 2 bốn dạng bài",
+      "units": [
+        {
+          "n": 1,
+          "title": "Giới thiệu khóa học về kĩ năng IELTS Writing",
+          "type": "lesson",
+          "done": true,
+          "cups": "12/12"
+        },
+        {
+          "n": 2,
+          "title": "Cấu trúc của câu",
+          "type": "lesson",
+          "done": false,
+          "partial": "5/6 phần",
+          "cups": "12/18"
+        },
+        {
+          "n": 3,
+          "title": "Cấu trúc của một đoạn văn",
+          "type": "lesson",
+          "done": true,
+          "cups": "21/27"
+        },
+        {
+          "n": 4,
+          "title": "Bài chấm: Viết đoạn",
+          "type": "graded",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 5,
+          "title": "Writing Task 1: Biểu đồ xu hướng",
+          "type": "lesson",
+          "done": true,
+          "cups": "9/12"
+        },
+        {
+          "n": 6,
+          "title": "Phòng ảo Writing Prep AI - Đề 1: Biểu đồ xu hướng",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 7,
+          "title": "Bài chấm WT1: Biểu đồ xu hướng",
+          "type": "graded",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 8,
+          "title": "Writing Task 1: Biểu đồ so sánh",
+          "type": "lesson",
+          "done": true,
+          "cups": "10/12"
+        },
+        {
+          "n": 9,
+          "title": "Phòng ảo Writing Prep AI - Đề 2: Biểu đồ so sánh",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 10,
+          "title": "Bài chấm WT1: Biểu đồ so sánh",
+          "type": "graded",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 11,
+          "title": "Writing Task 1: Các dạng biểu đồ khác",
+          "type": "lesson",
+          "done": true,
+          "cups": "9/9"
+        },
+        {
+          "n": 12,
+          "title": "Phòng ảo Writing Prep AI - Đề 3: Miêu tả quy trình",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 13,
+          "title": "Bài chấm WT1: Biểu đồ Process",
+          "type": "graded",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 14,
+          "title": "Phòng ảo Writing Prep AI - Đề 4: Miêu tả bản đồ",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 15,
+          "title": "Bài chấm WT1: Bản đồ",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 16,
+          "title": "Writing Task 2: Dạng bài Opinion",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 17,
+          "title": "Phòng ảo Writing Prep AI - Đề 5: Dạng bài Opinion",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 18,
+          "title": "Writing Task 2: Dạng bài Advantages and disadvantages",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 19,
+          "title": "Phòng ảo Writing Prep AI - Đề 6: Dạng bài Advantages outweigh Disadvantages",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 20,
+          "title": "Bài chấm WT2: Dạng bài Advantages and disadvantages",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 21,
+          "title": "Writing Task 2: Dạng bài Discuss both views and give your own opinion",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 22,
+          "title": "Phòng ảo Writing Prep AI - Đề 7: Dạng Discuss both views and give your opinion",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 23,
+          "title": "Bài chấm WT2: Dạng bài Discuss both views and give your own opinion",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 24,
+          "title": "Writing Task 2: Dạng bài Problems - Causes - Solutions",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 25,
+          "title": "Phòng ảo Writing Prep AI - Đề 8: Dạng Causes - Effects",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 26,
+          "title": "Bài chấm WT2: Dạng bài Causes - Solutions",
+          "type": "graded",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/211",
+      "totalUnits": 26,
+      "doneUnits": 9
+    },
+    {
+      "id": "prep-106",
+      "prepId": 106,
+      "name": "IELTS - Writing trung cấp",
+      "level": "Trung cấp",
+      "track": "W",
+      "summary": "Writing Task 1 đủ dạng (kể cả bản đồ, quy trình) và Writing Task 2 năm dạng bài",
+      "units": [
+        {
+          "n": 1,
+          "title": "Giới thiệu",
+          "type": "lesson",
+          "done": true,
+          "cups": "12/12"
+        },
+        {
+          "n": 2,
+          "title": "Giới thiệu về Writing Task 1",
+          "type": "lesson",
+          "done": true,
+          "cups": "22/24"
+        },
+        {
+          "n": 3,
+          "title": "Writing Task 1 - Biểu đồ xu hướng",
+          "type": "lesson",
+          "done": true,
+          "cups": "23/27"
+        },
+        {
+          "n": 4,
+          "title": "Chữa đề: WT 1 - Biểu đồ xu hướng",
+          "type": "lesson",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 5,
+          "title": "Phòng ảo Writing Prep AI - Đề 1: WT1 - Biểu đồ xu hướng",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 6,
+          "title": "Writing Task 1 - Biểu đồ so sánh",
+          "type": "lesson",
+          "done": true,
+          "cups": "16/18"
+        },
+        {
+          "n": 7,
+          "title": "Phòng ảo Writing Prep AI - Đề 2: WT1 - Biểu đồ so sánh",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 8,
+          "title": "Bài chấm 1: WT1 - Biểu đồ so sánh",
+          "type": "graded",
+          "done": true,
+          "cups": "2/3"
+        },
+        {
+          "n": 9,
+          "title": "Bài kiểm tra 1",
+          "type": "test",
+          "done": true,
+          "cups": "1/3"
+        },
+        {
+          "n": 10,
+          "title": "Writing Task 1 - Dạng tổng hợp các loại biểu đồ",
+          "type": "lesson",
+          "done": false,
+          "partial": "6/8 phần",
+          "cups": "12/24"
+        },
+        {
+          "n": 11,
+          "title": "Phòng ảo Writing Prep AI - Đề 3: WT1 - Mixed Charts",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 12,
+          "title": "Bài chấm 2: Mixed Charts",
+          "type": "graded",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 13,
+          "title": "Writing Task 1 - Miêu tả bản đồ",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 14,
+          "title": "Phòng ảo Writing Prep AI - Đề 4: WT 1 - Miêu tả bản đồ",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 15,
+          "title": "Bài chấm 3: WT 1 - Miêu tả bản đồ",
+          "type": "graded",
+          "done": true,
+          "cups": "3/3"
+        },
+        {
+          "n": 16,
+          "title": "Writing Task 1 - Miêu tả quy trình",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 17,
+          "title": "Bài chấm 4: Diagrams",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 18,
+          "title": "Bài kiểm tra 2",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 19,
+          "title": "Giới thiệu về Writing Task 2",
+          "type": "lesson",
+          "done": true,
+          "cups": "17/18"
+        },
+        {
+          "n": 20,
+          "title": "Writing Task 2 - Dạng bài nghị luận",
+          "type": "lesson",
+          "done": false,
+          "partial": "2/12 phần",
+          "cups": "4/36"
+        },
+        {
+          "n": 21,
+          "title": "Phòng ảo Writing Prep AI - Đề 5: WT2 - To what extent do you agree/disagree?",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 22,
+          "title": "Writing Task 2 - Dạng bài thảo luận",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 23,
+          "title": "Phòng ảo Writing Prep AI - Đề 8: WT 2 - Advantages and Disadvantages",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 24,
+          "title": "Writing Task 2: Dạng bài Discuss both views and give your opinion",
+          "type": "lesson",
+          "done": false,
+          "partial": "1/8 phần",
+          "cups": "3/24"
+        },
+        {
+          "n": 25,
+          "title": "Phòng ảo Writing Prep AI - Đề 6: WT2 - Discussion",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 26,
+          "title": "Bài chấm 5: Discussion",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 27,
+          "title": "Bài kiểm tra 3",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 28,
+          "title": "Writing Task 2 - Dạng bài Problem/Causes- Solution",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 29,
+          "title": "Phòng ảo Writing Prep AI - Đề 7: WT2 - Problem/ Cause - Solution",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 30,
+          "title": "Bài chấm 6: Problem/ Cause - Solution essays",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 31,
+          "title": "Writing Task 2 - Dạng bài gồm 2 câu hỏi",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 32,
+          "title": "Bài chấm 7: Two-Part Question Essays (1)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 33,
+          "title": "Bài chấm 8: Two-Part Question Essays (2)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 34,
+          "title": "Bài kiểm tra cuối khoá",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/106",
+      "totalUnits": 34,
+      "doneUnits": 10
+    },
+    {
+      "id": "prep-112",
+      "prepId": 112,
+      "name": "IELTS Speaking Cơ bản Plus",
+      "level": "Cơ bản",
+      "track": "S",
+      "summary": "Tiêu chí chấm, mở rộng câu trả lời, Speaking Part 1 các chủ đề quen thuộc",
+      "units": [
+        {
+          "n": 1,
+          "title": "Các tiêu chí chấm và đánh giá IELTS Speaking",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 2,
+          "title": "Phương pháp mở rộng câu trả lời",
+          "type": "lesson",
+          "done": true,
+          "cups": "1/3"
+        },
+        {
+          "n": 3,
+          "title": "Chủ đề: Giới thiệu bản thân",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 4,
+          "title": "Bài chấm 1: Giới thiệu bản thân (1)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 5,
+          "title": "Bài chấm 2: Giới thiệu bản thân (2)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 6,
+          "title": "Phòng ảo Speaking Prep AI - Đề 1: Speaking part 1 (Chủ đề: Thói quen hàng ngày)",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 7,
+          "title": "Phòng ảo Speaking Prep AI - Đề 2: Speaking part 1 (Chủ đề: Thức khuya)",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 8,
+          "title": "Chủ đề: Nói về các sự vật/ sự việc xung quanh",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 9,
+          "title": "Bài chấm 3: Nói về các sự vật/ sự việc xung quanh (1)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 10,
+          "title": "Bài chấm 4: Nói về các sự vật/ sự việc xung quanh (2)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 11,
+          "title": "Phòng ảo Speaking Prep AI - Đề 3: Speaking part 1 (Chủ đề: Sinh nhật)",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 12,
+          "title": "Phòng ảo Speaking Prep AI - Đề 4: Speaking part 1 (Chủ đề: Hoạt động thú vị)",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 13,
+          "title": "Kiểm tra giữa khoá Speaking",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 14,
+          "title": "Chủ đề: Kể về quá khứ",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 15,
+          "title": "Bài chấm 5: Kể về quá khứ (1)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 16,
+          "title": "Bài chấm 6: Kể về quá khứ (2)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 17,
+          "title": "Phòng ảo Speaking Prep AI - Đề 5: Speaking part 1 (Chủ đề: Thời thơ ấu)",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 18,
+          "title": "Phòng ảo Speaking Prep AI - Đề 6: Speaking part 1 (Chủ đề: Âm nhạc)",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 19,
+          "title": "Chủ đề: Kể về những kế hoạch và dự đoán cho tương lai",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 20,
+          "title": "Bài chấm 7: Kể về những kế hoạch và dự đoán cho tương lai (1)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 21,
+          "title": "Bài chấm 8: Kể về những kế hoạch và dự đoán cho tương lai (2)",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 22,
+          "title": "Phòng ảo Speaking Prep AI - Đề 7: Speaking part 1 (Chủ đề: Chụp ảnh)",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 23,
+          "title": "Phòng ảo Speaking Prep AI - Đề 8: Speaking part 1 (Chủ đề: Công việc)",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 24,
+          "title": "Kiểm tra cuối khoá Speaking",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/112",
+      "totalUnits": 24,
+      "doneUnits": 1
+    },
+    {
+      "id": "prep-109",
+      "prepId": 109,
+      "name": "IELTS - Speaking trung cấp",
+      "level": "Trung cấp",
+      "track": "S",
+      "summary": "Ngữ pháp, độ trôi chảy, phát âm; 8 nhóm chủ đề Speaking Part 2–3",
+      "units": [
+        {
+          "n": 1,
+          "title": "Giới thiệu về IELTS Speaking",
+          "type": "lesson",
+          "done": false,
+          "partial": "2/5 phần",
+          "cups": "4/15"
+        },
+        {
+          "n": 2,
+          "title": "Mở rộng phạm vi và tính chính xác của ngữ pháp",
+          "type": "lesson",
+          "done": true,
+          "cups": "4/6"
+        },
+        {
+          "n": 3,
+          "title": "Tăng độ trôi chảy và mạch lạc cho bài nói",
+          "type": "lesson",
+          "done": true,
+          "cups": "5/6"
+        },
+        {
+          "n": 4,
+          "title": "Phát âm toàn diện",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 5,
+          "title": "Nhóm chủ đề miêu tả người",
+          "type": "lesson",
+          "done": false,
+          "partial": "2/4 phần",
+          "cups": "4/12"
+        },
+        {
+          "n": 6,
+          "title": "Phòng ảo Speaking Prep AI - Đề 1: Nhóm chủ đề miêu tả người",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 7,
+          "title": "Bài chấm 1: Nhóm chủ đề miêu tả người thân",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 8,
+          "title": "Phòng ảo Speaking Prep AI - Đề 2: Nhóm chủ đề miêu tả người nổi tiếng",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 9,
+          "title": "Bài chấm 2: Nhóm chủ đề miêu tả người nổi tiếng",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 10,
+          "title": "Bài kiểm tra giữa khoá",
+          "type": "test",
+          "done": false
+        },
+        {
+          "n": 11,
+          "title": "Nhóm chủ đề miêu tả địa điểm",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 12,
+          "title": "Phòng ảo Speaking Prep AI - Đề 3: Nhóm chủ đề miêu tả thành phố/ đất nước",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 13,
+          "title": "Bài chấm 3: Nhóm chủ đề miêu tả thành phố/ đất nước",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 14,
+          "title": "Phòng ảo Speaking Prep AI - Đề 4: Nhóm chủ đề miêu tả tòa nhà",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 15,
+          "title": "Bài chấm 4: Nhóm chủ đề miêu tả tòa nhà",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 16,
+          "title": "Nhóm chủ đề miêu tả đồ vật",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 17,
+          "title": "Phòng ảo Speaking Prep AI - Đề 5: Nhóm chủ đề miêu tả đồ vật",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 18,
+          "title": "Bài chấm 5: Nhóm chủ đề miêu tả đồ vật",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 19,
+          "title": "Phòng ảo Speaking Prep AI - Đề 6: Nhóm chủ đề miêu tả đồ điện tử",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 20,
+          "title": "Bài chấm 6: Nhóm chủ đề miêu tả đồ điện tử",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 21,
+          "title": "Nhóm chủ đề miêu tả sự kiện và trải nghiệm",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 22,
+          "title": "Phòng ảo Speaking Prep AI - Đề 7: Nhóm chủ đề miêu tả sự kiện hạnh phúc",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 23,
+          "title": "Bài chấm 7: Nhóm chủ đề miêu tả sự kiện hạnh phúc",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 24,
+          "title": "Phòng ảo Speaking Prep AI - Đề 8: Nhóm chủ đề miêu tả sự cố",
+          "type": "ai-room",
+          "done": false
+        },
+        {
+          "n": 25,
+          "title": "Bài chấm 8: Nhóm chủ đề miêu tả sự cố",
+          "type": "graded",
+          "done": false
+        },
+        {
+          "n": 26,
+          "title": "Nhóm Chủ đề Phương tiện truyền thông",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 27,
+          "title": "Nhóm chủ đề Sở thích",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 28,
+          "title": "Nhóm chủ đề Khác",
+          "type": "lesson",
+          "done": false
+        },
+        {
+          "n": 29,
+          "title": "Bài kiểm tra cuối khoá",
+          "type": "test",
+          "done": false
+        }
+      ],
+      "url": "https://app.prepedu.com/vi/course-details/109",
+      "totalUnits": 29,
+      "doneUnits": 2
+    }
+  ]
+}
